@@ -23,7 +23,7 @@ Browser extensions for daily work on GitHub, Slack, Google, LinkedIn and more. A
 | Extension | What it does | Browsers |
 |---|---|---|
 | [Meet Auto-Join](https://github.com/anshprat/gmeet-autojoin) | Clicks the Join button on the Google Meet pre-join page. An optional list limits it to the meetings you choose. | Chrome |
-| [Standup Timer](https://github.com/anshprat/standup-timer) | Shows a configurable standup timer on the page, for example on Linear while you share your screen. | Chrome |
+| [Standup Timer](https://github.com/anshprat/standup-timer) | Shows a configurable standup timer on the page, for example on Linear while you share your screen. | Chrome, Firefox |
 | [Linear for Google Docs](https://github.com/anshprat/linear-gdoc) | Creates Linear issues from the action items in a Google Doc, and keeps the checkboxes and the issue states in sync. | Chrome |
 
 ## Slack and LinkedIn
